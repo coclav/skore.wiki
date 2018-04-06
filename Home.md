@@ -1,3 +1,3 @@
 Welcome to the skore wiki!
 
-What are [Spaces](abc)
+What are [Spaces](spaces)
